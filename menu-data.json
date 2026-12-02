@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-01T04:18:50.601Z",
+  "lastUpdated": "2026-12-02T12:01:53.413Z",
   "schools": {
     "kenilworth": {
       "label": "Middle School",
@@ -543,8 +543,9 @@
             "Jicama Sticks",
             "Hummus Cup",
             "FEED Special - Sonoma County Apples",
-            "Kiwi",
-            "Fresh Nectarine, size 56-64",
+            "FEED Sonoma Seasonal Special - Asian Pears",
+            "Fresh Bananas",
+            "Unsweetened Applesauce Cups",
             "Dinner Roll, WG"
           ]
         },
@@ -988,7 +989,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-01T04:18:49.736Z"
+      "lastFetched": "2026-12-02T12:01:52.519Z"
     },
     "penngrove": {
       "label": "Elementary",
@@ -1227,7 +1228,7 @@
             "Salad Bar with Garbanzo Beans",
             "Fresh Apples",
             "Fresh Orange Wedges",
-            "Pretzel Goldfish"
+            "Artisan Dinner Roll"
           ]
         },
         "2026-12-01": {
@@ -1269,16 +1270,16 @@
             "Pesto Pasta with Chicken",
             "Pesto Pasta",
             "Salad Bar with Garbanzo Beans",
-            "Mandarin Oranges",
-            "Kiwi",
-            "Whole-Grain Artisan Roll"
+            "Fresh Apples",
+            "Fresh Pears",
+            "Pretzel Goldfish"
           ]
         },
         "2026-12-04": {
           "breakfast": [
             "Vanilla Yogurt and Granola",
-            "Mandarin Oranges",
-            "Kiwi"
+            "Fresh Orange Wedges",
+            "Fresh Pears"
           ],
           "lunch": [
             "Pepperoni Pizza Calzone",
@@ -1341,8 +1342,8 @@
             "Sweet & Sour Chicken and Rice",
             "Plant-Based Sweet & Sour Chik'n with Rice",
             "Salad Bar with Kidney Beans",
-            "Fresh Orange Wedges",
-            "Fresh Pears"
+            "Kiwi",
+            "Mandarin Oranges"
           ]
         },
         "2026-12-11": {
@@ -1469,7 +1470,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-01T04:18:50.601Z"
+      "lastFetched": "2026-12-02T12:01:53.413Z"
     }
   }
 }
