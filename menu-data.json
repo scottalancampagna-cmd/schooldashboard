@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-02T12:01:53.413Z",
+  "lastUpdated": "2026-12-03T16:09:22.948Z",
   "schools": {
     "kenilworth": {
       "label": "Middle School",
@@ -554,11 +554,12 @@
             "Assorted Cereal, 2 oz",
             "Cinnamon Roll with Icing",
             "Bacon Egg Cheese Breakfast Muffin",
-            "Cinnamon Crumble",
+            "Blueberry Bread Slice",
             "Assorted Juice Box",
-            "Kiwi",
-            "Fresh Nectarine, size 56-64",
             "Unsweetened Applesauce Cups",
+            "Fresh Bananas",
+            "FEED Sonoma Seasonal Special - Asian Pears",
+            "FEED Special - Sonoma County Apples",
             "Mozzarella String Cheese",
             "Strawberry/Blueberry/Raspberry Yogurt"
           ],
@@ -572,8 +573,9 @@
             "Cucumber Sliced Fresh Point",
             "Jicama Sticks",
             "FEED Special - Sonoma County Apples",
-            "Kiwi",
-            "Fresh Nectarine, size 56-64",
+            "Fresh Bananas",
+            "FEED Special - Asian Pear from Earthseed Farm",
+            "Unsweetened Applesauce Cups",
             "Dinner Roll, WG"
           ]
         },
@@ -989,7 +991,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-02T12:01:52.519Z"
+      "lastFetched": "2026-12-03T16:09:22.498Z"
     },
     "penngrove": {
       "label": "Elementary",
@@ -1470,7 +1472,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-02T12:01:53.413Z"
+      "lastFetched": "2026-12-03T16:09:22.948Z"
     }
   }
 }
