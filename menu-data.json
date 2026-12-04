@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-03T16:09:22.948Z",
+  "lastUpdated": "2026-12-04T21:43:47.978Z",
   "schools": {
     "kenilworth": {
       "label": "Middle School",
@@ -582,14 +582,15 @@
         "2026-12-03": {
           "breakfast": [
             "Assorted Cereal, 2 oz",
-            "French Toast Sticks",
             "Whole Grain Brownie Fudge",
             "Banana Chocolate Breakfast Bar",
             "Sausage & Egg Tornado",
+            "Strawberry Cream Cheese Mini Bagels",
             "Assorted Juice Box",
             "Kiwi",
-            "Fresh Nectarines",
             "Unsweetened Applesauce Cups",
+            "FEED Sonoma Seasonal Special - Asian Pears",
+            "FEED Special - Sonoma County Apples",
             "Mozzarella String Cheese",
             "Strawberry/Blueberry/Raspberry Yogurt"
           ],
@@ -605,7 +606,8 @@
             "Jicama Sticks",
             "FEED Special - Sonoma County Apples",
             "Kiwi",
-            "Fresh Nectarine, size 56-64",
+            "FEED Special - Asian Pear from Earthseed Farm",
+            "Unsweetened Applesauce Cups",
             "Dinner Roll, WG"
           ]
         },
@@ -636,7 +638,9 @@
             "Jicama Sticks",
             "FEED Special - Sonoma County Apples",
             "Kiwi",
-            "Fresh Nectarine, size 56-64",
+            "FEED Special - Asian Pear from Earthseed Farm",
+            "Fresh Bananas",
+            "Unsweetened Applesauce Cups",
             "Dinner Roll, WG",
             "Mozzarella String Cheese"
           ]
@@ -991,7 +995,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-03T16:09:22.498Z"
+      "lastFetched": "2026-12-04T21:43:47.237Z"
     },
     "penngrove": {
       "label": "Elementary",
@@ -1302,14 +1306,14 @@
             "Plant-Based Burger w/ Cheese",
             "Salad Bar with Kidney Beans",
             "Fresh Apples",
-            "Mandarin Oranges"
+            "Fresh Orange Wedges"
           ]
         },
         "2026-12-08": {
           "breakfast": [
             "Mini Maple Pancakes",
             "Fresh Apples",
-            "Mandarin Oranges"
+            "Fresh Orange Wedges"
           ],
           "lunch": [
             "BBQ Pulled Pork Sandwich",
@@ -1359,7 +1363,7 @@
             "Pepperoni French Bread Pizza",
             "Salad Bar with Kidney Beans",
             "Fresh Apples",
-            "Mandarin Oranges"
+            "Fresh Orange Wedges"
           ]
         },
         "2026-12-14": {
@@ -1381,7 +1385,7 @@
           "breakfast": [
             "Egg & Cheese Breakfast Scrambler",
             "Fresh Apples",
-            "Mandarin Oranges"
+            "Fresh Orange Wedges"
           ],
           "lunch": [
             "Grilled Cheese Sandwich",
@@ -1472,7 +1476,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-03T16:09:22.948Z"
+      "lastFetched": "2026-12-04T21:43:47.978Z"
     }
   }
 }
