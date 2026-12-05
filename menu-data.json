@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-04T21:43:47.978Z",
+  "lastUpdated": "2026-12-05T21:38:13.176Z",
   "schools": {
     "kenilworth": {
       "label": "Middle School",
@@ -620,8 +620,8 @@
             "Whole Wheat Bagel with Cream Cheese",
             "Assorted Juice Box",
             "Kiwi",
-            "Fresh Nectarines",
             "Unsweetened Applesauce Cups",
+            "Fresh Bananas",
             "Mozzarella String Cheese",
             "Strawberry/Blueberry/Raspberry Yogurt"
           ],
@@ -667,6 +667,7 @@
             "Spicy Chicken Wrap",
             "Salami Protein Box",
             "Teriyaki Slam Dunker Sandwich",
+            "Fish and Chips",
             "Baby Carrots",
             "Cucumber Slices",
             "Hummus Cup",
@@ -727,10 +728,10 @@
           ],
           "lunch": [
             "Pepperoni Pizza Big Daddy's",
-            "Kolt Chipotle Chicken Sandwich",
             "Chicken Caesar Salad w/ Dinner Roll",
             "Turkey Ham & Cheese Sandwich",
             "Turkey Protein Box",
+            "Mac & Cheese",
             "Baby Carrots",
             "Cucumber Slices",
             "Hummus Cup",
@@ -995,7 +996,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-04T21:43:47.237Z"
+      "lastFetched": "2026-12-05T21:38:12.451Z"
     },
     "penngrove": {
       "label": "Elementary",
@@ -1476,7 +1477,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-04T21:43:47.978Z"
+      "lastFetched": "2026-12-05T21:38:13.176Z"
     }
   }
 }
