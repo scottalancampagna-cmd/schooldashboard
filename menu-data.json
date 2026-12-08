@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T21:33:31.390Z",
+  "lastUpdated": "2026-12-08T03:15:34.075Z",
   "schools": {
     "kenilworth": {
       "label": "Middle School",
@@ -655,7 +655,7 @@
             "Assorted Juice Box",
             "Unsweetened Applesauce Cups",
             "FEED Special - Sonoma County Apples",
-            "Fresh Bananas",
+            "FEED Special - Asian Pear from Earthseed Farm",
             "Mozzarella String Cheese",
             "Strawberry/Blueberry/Raspberry Yogurt"
           ],
@@ -673,9 +673,9 @@
             "Hummus Cup",
             "Jicama Sticks",
             "FEED Special - Sonoma County Apples",
-            "Fresh Bananas",
             "Kiwi",
             "Unsweetened Applesauce Cups",
+            "FEED Special - Asian Pear from Earthseed Farm",
             "Dinner Roll, WG",
             "String Cheese"
           ]
@@ -996,7 +996,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-06T21:33:31.012Z"
+      "lastFetched": "2026-12-08T03:15:33.294Z"
     },
     "penngrove": {
       "label": "Elementary",
@@ -1477,7 +1477,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-06T21:33:31.390Z"
+      "lastFetched": "2026-12-08T03:15:34.075Z"
     }
   }
 }
