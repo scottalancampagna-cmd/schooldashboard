@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T00:25:52.057Z",
+  "lastUpdated": "2026-12-10T04:47:06.107Z",
   "calendars": {
     "kenilworth": {
       "label": "Middle School",
@@ -2196,7 +2196,7 @@
           "events": []
         }
       },
-      "lastScraped": "2026-12-09T00:25:51.771Z",
+      "lastScraped": "2026-12-10T04:47:05.689Z",
       "noSchoolDatesFound": 40,
       "fallback": false
     },
@@ -4395,7 +4395,7 @@
           "events": []
         }
       },
-      "lastScraped": "2026-12-09T00:25:52.057Z",
+      "lastScraped": "2026-12-10T04:47:06.107Z",
       "noSchoolDatesFound": 65,
       "fallback": false
     }
