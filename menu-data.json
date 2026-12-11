@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-10T04:47:07.820Z",
+  "lastUpdated": "2026-12-11T06:51:51.581Z",
   "schools": {
     "kenilworth": {
       "label": "Middle School",
@@ -996,7 +996,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-10T04:47:07.091Z"
+      "lastFetched": "2026-12-11T06:51:51.241Z"
     },
     "penngrove": {
       "label": "Elementary",
@@ -1407,14 +1407,14 @@
             "Cheese Quesadilla",
             "Salad Bar with Garbanzo Beans",
             "Fresh Bananas",
-            "Fresh Apples"
+            "Fresh Pears"
           ]
         },
         "2026-12-17": {
           "breakfast": [
             "Whole Wheat Bagel",
             "Fresh Bananas",
-            "Fresh Apples"
+            "Fresh Pears"
           ],
           "lunch": [
             "Chicken Drumstick",
@@ -1422,7 +1422,7 @@
             "Salad Bar with Garbanzo Beans",
             "Mashed Potatoes",
             "Fresh Orange Wedges",
-            "Fresh Pears",
+            "Fresh Apples",
             "Whole-Grain Artisan Roll"
           ]
         },
@@ -1477,7 +1477,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-10T04:47:07.820Z"
+      "lastFetched": "2026-12-11T06:51:51.580Z"
     }
   }
 }
