@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-15T11:03:07.744Z",
+  "lastUpdated": "2026-12-16T06:50:27.907Z",
   "schools": {
     "kenilworth": {
       "label": "Middle School",
@@ -996,248 +996,11 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-15T11:03:07.127Z"
+      "lastFetched": "2026-12-16T06:50:27.524Z"
     },
     "penngrove": {
       "label": "Elementary",
       "menus": {
-        "2026-11-02": {
-          "breakfast": [
-            "Lemon Breakfast Bread",
-            "Fresh Orange Wedges",
-            "Fresh Pears"
-          ],
-          "lunch": [
-            "Cheeseburger",
-            "Plant-Based Burger w/ Cheese",
-            "Salad Bar with Kidney Beans",
-            "Fresh Apples",
-            "Fresh Plum, purple, red, or black"
-          ]
-        },
-        "2026-11-03": {
-          "breakfast": [
-            "Egg & Cheese Breakfast Taco",
-            "Fresh Apples",
-            "Fresh Plum, purple, red, or black"
-          ],
-          "lunch": [
-            "Grilled Cheese Sandwich",
-            "BBQ Beef Rib Sandwich",
-            "Salad Bar with Kidney Beans",
-            "Fresh Orange Wedges",
-            "Fresh Pears"
-          ]
-        },
-        "2026-11-04": {
-          "breakfast": [
-            "Assorted Cereal, 2 oz",
-            "Fresh Orange Wedges",
-            "Fresh Pears"
-          ],
-          "lunch": [
-            "Cheese & Green Chile Tamale",
-            "Chicken Tamale",
-            "Baby Carrots",
-            "Corn Niblets",
-            "Fresh Bananas",
-            "Fresh Apples"
-          ]
-        },
-        "2026-11-05": {
-          "breakfast": [
-            "Strawberry Oatmeal Bar",
-            "Fresh Bananas",
-            "Fresh Apples"
-          ],
-          "lunch": [
-            "Orange Chicken & Rice",
-            "Plant-Based Sweet & Sour Chik'n with Rice",
-            "Salad Bar with Kidney Beans",
-            "Fresh Orange Wedges",
-            "Kiwi"
-          ]
-        },
-        "2026-11-06": {
-          "breakfast": [
-            "Whole Wheat Bagel",
-            "Fresh Orange Wedges",
-            "Kiwi"
-          ],
-          "lunch": [
-            "Cheese French Bread Pizza",
-            "Pepperoni French Bread Pizza",
-            "Salad Bar with Kidney Beans",
-            "Fresh Apples",
-            "Fresh Pears"
-          ]
-        },
-        "2026-11-09": {
-          "breakfast": [
-            "Maple Belgian Waffle",
-            "Fresh Apples",
-            "Fresh Pears"
-          ],
-          "lunch": [
-            "Breaded Chicken Burger",
-            "Rebellyous Kickin' Sandwich (Plant-based)",
-            "Salad Bar with Garbanzo Beans",
-            "Fresh Orange Wedges",
-            "Fresh Apples"
-          ]
-        },
-        "2026-11-10": {
-          "breakfast": [
-            "Banana Muffin",
-            "Fresh Orange Wedges",
-            "Fresh Apples"
-          ],
-          "lunch": [
-            "Birria and Cheese Pupusa",
-            "Bean and Cheese Pupusa",
-            "Salad Bar with Garbanzo Beans",
-            "Corn Niblets",
-            "Fresh Apples",
-            "Fresh Pears"
-          ]
-        },
-        "2026-11-11": {
-          "breakfast": [],
-          "lunch": []
-        },
-        "2026-11-12": {
-          "breakfast": [
-            "Assorted Cereal, 2 oz",
-            "Fresh Apples",
-            "Fresh Pears"
-          ],
-          "lunch": [
-            "Mac & Cheese",
-            "Hot Dog",
-            "Salad Bar with Garbanzo Beans",
-            "Fresh Bananas",
-            "Fresh Orange Wedges"
-          ]
-        },
-        "2026-11-13": {
-          "breakfast": [
-            "Vanilla Yogurt and Granola",
-            "Fresh Bananas",
-            "Fresh Orange Wedges"
-          ],
-          "lunch": [
-            "Cheese Breadsticks",
-            "Salad Bar with Garbanzo Beans",
-            "Fresh Apples",
-            "Fresh Pears"
-          ]
-        },
-        "2026-11-16": {
-          "breakfast": [
-            "Blueberry Muffin",
-            "Fresh Apples",
-            "Fresh Pears"
-          ],
-          "lunch": [
-            "Teriyaki Chicken & Rice",
-            "Plant-Based Teriyaki Chik'n with Rice",
-            "Salad Bar with Kidney Beans",
-            "Fresh Orange Wedges",
-            "Kiwi"
-          ]
-        },
-        "2026-11-17": {
-          "breakfast": [
-            "Mini Maple Pancakes",
-            "Fresh Orange Wedges",
-            "Kiwi"
-          ],
-          "lunch": [
-            "Black Bean & Cheese Empanada",
-            "Salad Bar with Kidney Beans",
-            "Fresh Apples",
-            "Fresh Pears"
-          ]
-        },
-        "2026-11-18": {
-          "breakfast": [
-            "Assorted Cereal, 2 oz",
-            "Fresh Apples",
-            "Fresh Pears"
-          ],
-          "lunch": [
-            "Hamburger",
-            "Vegan Burger",
-            "Salad Bar with Kidney Beans",
-            "Fresh Bananas",
-            "Fresh Orange Wedges"
-          ]
-        },
-        "2026-11-19": {
-          "breakfast": [
-            "Zucchini Bread Slice",
-            "Fresh Bananas",
-            "Fresh Orange Wedges"
-          ],
-          "lunch": [
-            "Chicken Drumstick",
-            "Plant-Based Kickin' Tenders",
-            "Salad Bar with Kidney Beans",
-            "Mashed Potatoes",
-            "Fresh Apples",
-            "Fresh Pears",
-            "Whole-Grain Artisan Roll"
-          ]
-        },
-        "2026-11-20": {
-          "breakfast": [
-            "Ham and Swiss Cheese Croissant",
-            "Fresh Apples",
-            "Fresh Pears"
-          ],
-          "lunch": [
-            "Garlic Cheese French Bread",
-            "Baby Carrots",
-            "Corn Niblets",
-            "Fresh Apples",
-            "Fresh Orange Wedges"
-          ]
-        },
-        "2026-11-23": {
-          "breakfast": [],
-          "lunch": []
-        },
-        "2026-11-24": {
-          "breakfast": [],
-          "lunch": []
-        },
-        "2026-11-25": {
-          "breakfast": [],
-          "lunch": []
-        },
-        "2026-11-26": {
-          "breakfast": [],
-          "lunch": []
-        },
-        "2026-11-27": {
-          "breakfast": [],
-          "lunch": []
-        },
-        "2026-11-30": {
-          "breakfast": [
-            "Apple Oatmeal Bar",
-            "Unsweetened Applesauce Cups",
-            "Orange Tangerine Juice"
-          ],
-          "lunch": [
-            "Chicken Tenders",
-            "Plant-Based Kickin' Tenders",
-            "Salad Bar with Garbanzo Beans",
-            "Fresh Apples",
-            "Fresh Orange Wedges",
-            "Artisan Dinner Roll"
-          ]
-        },
         "2026-12-01": {
           "breakfast": [
             "Egg & Cheese English Muffin Sandwich",
@@ -1406,14 +1169,14 @@
             "Chicken and Cheese Quesadilla",
             "Cheese Quesadilla",
             "Salad Bar with Garbanzo Beans",
-            "Fresh Bananas",
+            "Fresh Apples",
             "Fresh Pears"
           ]
         },
         "2026-12-17": {
           "breakfast": [
             "Whole Wheat Bagel",
-            "Fresh Bananas",
+            "Fresh Apples",
             "Fresh Pears"
           ],
           "lunch": [
@@ -1475,9 +1238,269 @@
         "2026-12-31": {
           "breakfast": [],
           "lunch": []
+        },
+        "2027-01-01": {
+          "breakfast": [],
+          "lunch": []
+        },
+        "2027-01-04": {
+          "breakfast": [],
+          "lunch": []
+        },
+        "2027-01-05": {
+          "breakfast": [],
+          "lunch": []
+        },
+        "2027-01-06": {
+          "breakfast": [
+            "Assorted Cereal, 2 oz",
+            "Unsweetened Raisins",
+            "Unsweetened Applesauce Cups",
+            "Fruit Punch Juice"
+          ],
+          "lunch": [
+            "Bean & Cheese Burrito",
+            "Baby Carrots",
+            "Corn Niblets",
+            "Fresh Bananas",
+            "Fresh Apples",
+            "Pretzel Goldfish"
+          ]
+        },
+        "2027-01-07": {
+          "breakfast": [
+            "Banana Bread Slice",
+            "Fresh Bananas",
+            "Fresh Apples"
+          ],
+          "lunch": [
+            "Orange Chicken & Rice",
+            "Plant-Based Sweet & Sour Chik'n with Rice",
+            "Salad Bar with Kidney Beans",
+            "Fresh Pears",
+            "Fresh Orange Wedges"
+          ]
+        },
+        "2027-01-08": {
+          "breakfast": [
+            "Blueberry Muffin",
+            "Fresh Pears",
+            "Fresh Orange Wedges"
+          ],
+          "lunch": [
+            "Cheese Pizza Wedge",
+            "Pepperoni Pizza Wedge",
+            "Salad Bar with Kidney Beans",
+            "Fresh Apples",
+            "Fresh Orange Wedges"
+          ]
+        },
+        "2027-01-11": {
+          "breakfast": [
+            "Vanilla Liege Waffle",
+            "Fresh Apples",
+            "Fresh Orange Wedges"
+          ],
+          "lunch": [
+            "Breaded Chicken Burger",
+            "Rebellyous Kickin' Sandwich (Plant-based)",
+            "Salad Bar with Garbanzo Beans",
+            "Potatoes Wedges",
+            "Fresh Apples",
+            "Fresh Pears"
+          ]
+        },
+        "2027-01-12": {
+          "breakfast": [
+            "Ham and Swiss Cheese Croissant",
+            "Fresh Apples",
+            "Fresh Pears"
+          ],
+          "lunch": [
+            "Mac & Cheese",
+            "Hot Dog",
+            "Salad Bar with Garbanzo Beans",
+            "Fresh Orange Wedges",
+            "Fresh Apples"
+          ]
+        },
+        "2027-01-13": {
+          "breakfast": [
+            "Assorted Cereal, 2 oz",
+            "Fresh Orange Wedges",
+            "Fresh Apples"
+          ],
+          "lunch": [
+            "Bean and Cheese Pupusa",
+            "Birria and Cheese Pupusa",
+            "Baby Carrots",
+            "Corn Niblets",
+            "Fresh Bananas",
+            "Fresh Pears"
+          ]
+        },
+        "2027-01-14": {
+          "breakfast": [
+            "Sunrise Muffin",
+            "Fresh Bananas",
+            "Fresh Pears"
+          ],
+          "lunch": [
+            "Cheese Lasagna",
+            "Salad Bar with Garbanzo Beans",
+            "Fresh Apples",
+            "Fresh Orange Wedges"
+          ]
+        },
+        "2027-01-15": {
+          "breakfast": [
+            "Vanilla Yogurt and Granola",
+            "Fresh Apples",
+            "Fresh Orange Wedges"
+          ],
+          "lunch": [
+            "Cheese Breadsticks",
+            "Salad Bar with Garbanzo Beans",
+            "Fresh Orange Wedges",
+            "Fresh Apples"
+          ]
+        },
+        "2027-01-18": {
+          "breakfast": [],
+          "lunch": []
+        },
+        "2027-01-19": {
+          "breakfast": [
+            "Lemon Breakfast Bread",
+            "Fresh Orange Wedges",
+            "Fresh Apples"
+          ],
+          "lunch": [
+            "Hamburger",
+            "Vegan Burger",
+            "Salad Bar with Kidney Beans",
+            "Fresh Orange Wedges",
+            "Fresh Pears"
+          ]
+        },
+        "2027-01-20": {
+          "breakfast": [
+            "Assorted Cereal, 2 oz",
+            "Fresh Orange Wedges",
+            "Fresh Pears"
+          ],
+          "lunch": [
+            "Black Bean & Cheese Empanada",
+            "Chicken Enchilada Empanada",
+            "Baby Carrots",
+            "Corn Niblets",
+            "Fresh Bananas",
+            "Fresh Apples",
+            "Tortilla Chips"
+          ]
+        },
+        "2027-01-21": {
+          "breakfast": [
+            "Strawberry Oatmeal Bar",
+            "Fresh Bananas",
+            "Fresh Apples"
+          ],
+          "lunch": [
+            "Teriyaki Chicken & Rice",
+            "Plant-Based Teriyaki Chik'n with Rice",
+            "Salad Bar with Kidney Beans",
+            "Fresh Apples",
+            "Fresh Orange Wedges"
+          ]
+        },
+        "2027-01-22": {
+          "breakfast": [
+            "Whole Wheat Bagel",
+            "Fresh Apples",
+            "Fresh Orange Wedges"
+          ],
+          "lunch": [
+            "Garlic Cheese French Bread",
+            "Salad Bar with Kidney Beans",
+            "Fresh Orange Wedges",
+            "Fresh Pears"
+          ]
+        },
+        "2027-01-25": {
+          "breakfast": [
+            "Maple Belgian Waffle",
+            "Fresh Oranges",
+            "Fresh Pears"
+          ],
+          "lunch": [
+            "Chicken Tenders",
+            "Plant-Based Kickin' Tenders",
+            "Salad Bar with Garbanzo Beans",
+            "Fresh Apples",
+            "Fresh Pears",
+            "Pretzel Goldfish"
+          ]
+        },
+        "2027-01-26": {
+          "breakfast": [
+            "Egg & Cheese English Muffin Sandwich",
+            "Fresh Apples",
+            "Fresh Pears",
+            "Mozzarella String Cheese"
+          ],
+          "lunch": [
+            "Meatball Sub",
+            "Meatless Meatball Sub",
+            "Salad Bar with Garbanzo Beans",
+            "Fresh Orange Wedges",
+            "Fresh Apples"
+          ]
+        },
+        "2027-01-27": {
+          "breakfast": [
+            "Assorted Cereal, 2 oz",
+            "Fresh Orange Wedges",
+            "Fresh Apples"
+          ],
+          "lunch": [
+            "Roasted Potato and Cheese Taquito",
+            "Baby Carrots",
+            "Corn Niblets",
+            "Mild Salsa",
+            "Fresh Bananas",
+            "Fresh Pears"
+          ]
+        },
+        "2027-01-28": {
+          "breakfast": [
+            "Banana Muffin",
+            "Fresh Bananas",
+            "Fresh Pears"
+          ],
+          "lunch": [
+            "Pesto Pasta with Chicken",
+            "Pesto Pasta",
+            "Salad Bar with Garbanzo Beans",
+            "Fresh Apples",
+            "Fresh Orange Wedges"
+          ]
+        },
+        "2027-01-29": {
+          "breakfast": [
+            "Vanilla Yogurt and Granola",
+            "Fresh Apples",
+            "Orange Tangerine Juice"
+          ],
+          "lunch": [
+            "Pepperoni Pizza Calzone",
+            "Cheese Pizza Calzone",
+            "Salad Bar with Garbanzo Beans",
+            "Fresh Orange Wedges",
+            "Fresh Pears"
+          ]
         }
       },
-      "lastFetched": "2026-12-15T11:03:07.744Z"
+      "lastFetched": "2026-12-16T06:50:27.907Z"
     }
   }
 }
