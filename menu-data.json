@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-19T17:57:53.633Z",
+  "lastUpdated": "2026-12-20T18:02:46.727Z",
   "schools": {
     "kenilworth": {
       "label": "Middle School",
@@ -996,7 +996,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-19T17:57:53.052Z"
+      "lastFetched": "2026-12-20T18:02:46.392Z"
     },
     "penngrove": {
       "label": "Elementary",
@@ -1500,7 +1500,7 @@
           ]
         }
       },
-      "lastFetched": "2026-12-19T17:57:53.632Z"
+      "lastFetched": "2026-12-20T18:02:46.727Z"
     }
   }
 }
