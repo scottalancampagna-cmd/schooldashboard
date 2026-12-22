@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-21T21:53:23.458Z",
+  "lastUpdated": "2026-12-22T20:04:48.121Z",
   "schools": {
     "kenilworth": {
       "label": "Middle School",
@@ -996,7 +996,7 @@
           "lunch": []
         }
       },
-      "lastFetched": "2026-12-21T21:53:23.115Z"
+      "lastFetched": "2026-12-22T20:04:47.537Z"
     },
     "penngrove": {
       "label": "Elementary",
@@ -1380,14 +1380,14 @@
             "Vegan Burger",
             "Salad Bar with Kidney Beans",
             "Fresh Orange Wedges",
-            "Fresh Pears"
+            "Kiwi"
           ]
         },
         "2027-01-20": {
           "breakfast": [
             "Assorted Cereal, 2 oz",
             "Fresh Orange Wedges",
-            "Fresh Pears"
+            "Kiwi"
           ],
           "lunch": [
             "Black Bean & Cheese Empanada",
@@ -1409,35 +1409,35 @@
             "Teriyaki Chicken & Rice",
             "Plant-Based Teriyaki Chik'n with Rice",
             "Salad Bar with Kidney Beans",
-            "Fresh Apples",
-            "Fresh Orange Wedges"
+            "Fresh Orange Wedges",
+            "Fresh Pears"
           ]
         },
         "2027-01-22": {
           "breakfast": [
             "Whole Wheat Bagel",
-            "Fresh Apples",
-            "Fresh Orange Wedges"
+            "Fresh Orange Wedges",
+            "Fresh Pears"
           ],
           "lunch": [
             "Garlic Cheese French Bread",
             "Salad Bar with Kidney Beans",
-            "Fresh Orange Wedges",
-            "Fresh Pears"
+            "Fresh Apples",
+            "Mandarin Oranges"
           ]
         },
         "2027-01-25": {
           "breakfast": [
             "Maple Belgian Waffle",
-            "Fresh Oranges",
-            "Fresh Pears"
+            "Fresh Apples",
+            "Mandarin Oranges"
           ],
           "lunch": [
             "Chicken Tenders",
             "Plant-Based Kickin' Tenders",
             "Salad Bar with Garbanzo Beans",
             "Fresh Apples",
-            "Fresh Pears",
+            "Kiwi",
             "Pretzel Goldfish"
           ]
         },
@@ -1445,7 +1445,7 @@
           "breakfast": [
             "Egg & Cheese English Muffin Sandwich",
             "Fresh Apples",
-            "Fresh Pears",
+            "Kiwi",
             "Mozzarella String Cheese"
           ],
           "lunch": [
@@ -1453,14 +1453,14 @@
             "Meatless Meatball Sub",
             "Salad Bar with Garbanzo Beans",
             "Fresh Orange Wedges",
-            "Fresh Apples"
+            "Fresh Pears"
           ]
         },
         "2027-01-27": {
           "breakfast": [
             "Assorted Cereal, 2 oz",
             "Fresh Orange Wedges",
-            "Fresh Apples"
+            "Fresh Pears"
           ],
           "lunch": [
             "Roasted Potato and Cheese Taquito",
@@ -1468,39 +1468,40 @@
             "Corn Niblets",
             "Mild Salsa",
             "Fresh Bananas",
-            "Fresh Pears"
+            "Fresh Apples"
           ]
         },
         "2027-01-28": {
           "breakfast": [
             "Banana Muffin",
             "Fresh Bananas",
-            "Fresh Pears"
+            "Fresh Apples"
           ],
           "lunch": [
             "Pesto Pasta with Chicken",
             "Pesto Pasta",
             "Salad Bar with Garbanzo Beans",
-            "Fresh Apples",
-            "Fresh Orange Wedges"
+            "Fresh Orange Wedges",
+            "Fresh Pears"
           ]
         },
         "2027-01-29": {
           "breakfast": [
             "Vanilla Yogurt and Granola",
-            "Fresh Apples",
+            "Fresh Orange Wedges",
+            "Fresh Pears",
             "Orange Tangerine Juice"
           ],
           "lunch": [
             "Pepperoni Pizza Calzone",
             "Cheese Pizza Calzone",
             "Salad Bar with Garbanzo Beans",
-            "Fresh Orange Wedges",
-            "Fresh Pears"
+            "Fresh Apples",
+            "Mandarin Oranges"
           ]
         }
       },
-      "lastFetched": "2026-12-21T21:53:23.458Z"
+      "lastFetched": "2026-12-22T20:04:48.121Z"
     }
   }
 }
